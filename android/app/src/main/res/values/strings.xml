@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CheckVan Pro</string>
+    <string name="title_activity_main">CheckVan Pro</string>
+    <string name="package_name">com.checkvan.pro</string>
+    <string name="custom_url_scheme">com.checkvan.pro</string>
+</resources>
